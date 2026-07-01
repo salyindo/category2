@@ -22,3 +22,21 @@ function initialisationEmployes() : array {
     return $Employes;
 }
 initialisationEmployes();
+
+
+function existeDepartement($departements, $code) {
+    foreach($departements as $departement) {
+        if($departement["code"] == $code) {
+            return true; 
+        }
+    }
+    return false; 
+
+
+
+    function enregistrerDepartement(&$departements, $departement) {
+    if(!existeDepartement($departements, $departement["code"])) {
+        $departements[] = $departement;
+    }
+}
+}
