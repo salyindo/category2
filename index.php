@@ -21,3 +21,4 @@ function initialisationEmployes() : array {
     ];
     return $Employes;
 }
+initialisationEmployes();
